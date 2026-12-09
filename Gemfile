@@ -5,7 +5,7 @@ ruby file: ".ruby-version"
 gem "rails", github: "rails/rails"
 
 # Drivers
-gem "sqlite3", "~> 2.9"
+gem "sqlite3", "~> 2.10"
 gem "redis", ">= 4.0.1"
 
 # Deployment
